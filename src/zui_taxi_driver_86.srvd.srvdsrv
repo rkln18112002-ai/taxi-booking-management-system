@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition'
+define service ZUI_TAXI_DRIVER_86 {
+  expose Z_I_TAXI_DRIVER_86 as Driver;
+}

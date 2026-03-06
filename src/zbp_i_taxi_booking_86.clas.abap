@@ -1,0 +1,10 @@
+CLASS zbp_i_taxi_booking_86 DEFINITION
+  PUBLIC
+  ABSTRACT
+  FINAL
+  FOR BEHAVIOR OF z_i_taxi_booking_86.
+ENDCLASS.
+
+
+CLASS zbp_i_taxi_booking_86 IMPLEMENTATION.
+ENDCLASS.

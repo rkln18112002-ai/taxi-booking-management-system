@@ -1,0 +1,4 @@
+@EndUserText.label: 'Taxi Booking Service'
+define service ZUI_TAXI_BOOKING_86 {
+  expose Z_C_TAXI_BOOKING_86;
+}

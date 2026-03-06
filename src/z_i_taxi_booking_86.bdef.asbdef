@@ -1,0 +1,20 @@
+managed implementation in class zbp_i_taxi_booking_86 unique;
+strict ( 2 );
+
+define behavior for Z_I_TAXI_BOOKING_86 //alias <alias_name>
+persistent table ztaxi_booking
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) booking_uuid;
+
+  action AssignDriver;
+action StartTrip;
+action CompleteTrip;
+
+determination SetDefaultStatus on modify { create; }
+}

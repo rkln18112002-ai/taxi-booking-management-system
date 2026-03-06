@@ -1,0 +1,14 @@
+managed implementation in class zbp_i_taxi_driver_86 unique;
+strict ( 2 );
+
+define behavior for Z_I_TAXI_DRIVER_86 //alias <alias_name>
+persistent table ztaxi_driver_86
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) driver_id;
+}
